@@ -17,4 +17,4 @@
 Please fill out a bug report [here](https://github.com/dmccoystephenson/FoodSpoilage/issues?q=is%3Aissue+is%3Aopen+label%3Abug).
 
 ## bStats
-You can view the bStats page for the plugin [here](https://www.spigotmc.org/resources/food-spoilage.81507/).
+You can view the bStats page for the plugin [here](https://bstats.org/plugin/bukkit/Food%20Spoilage/8992).
