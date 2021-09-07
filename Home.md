@@ -4,11 +4,11 @@
 - [User Guide (coming soon)](https://github.com/dmccoystephenson/FoodSpoilage/wiki/Guide)
 - [List of Commands (coming soon)](https://github.com/dmccoystephenson/FoodSpoilage/wiki/Commands)
 - [FAQ (coming soon)](https://github.com/dmccoystephenson/FoodSpoilage/wiki/FAQ)
-- [Major Version Changes (coming soon)](https://github.com/dmccoystephenson/FoodSpoilage/wiki/Major-Version-Changes)
+- [Major Version Changes](https://github.com/dmccoystephenson/FoodSpoilage/wiki/Major-Version-Changes)
 - [Releases](https://github.com/dmccoystephenson/FoodSpoilageFoodSpoilage/releases)
 
 ## Project Planning
-- [Notes for Developers (coming soon)](https://github.com/dmccoystephenson/FoodSpoilage/wiki/Developer-Notes)
+- [Notes for Developers](https://github.com/dmccoystephenson/FoodSpoilage/wiki/Developer-Notes)
 - [Known Bugs](https://github.com/dmccoystephenson/FoodSpoilage/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 - [Planned Features](https://github.com/dmccoystephenson/FoodSpoilage/issues?q=is%3Aopen+is%3Aissue+label%3AEpic)
 - [Planned Improvements](https://github.com/dmccoystephenson/FoodSpoilage/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement)
