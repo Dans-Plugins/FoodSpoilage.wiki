@@ -1,6 +1,6 @@
 # Food Spoilage Wiki
 ## Useful Links For Server Owners and Players
-- [What is Food Spoilage? (coming soon)](https://github.com/dmccoystephenson/FoodSpoilage/wiki/What-is-this%3F)
+- [What is Food Spoilage?](https://github.com/dmccoystephenson/FoodSpoilage/wiki/What-is-this%3F)
 - [User Guide (coming soon)](https://github.com/dmccoystephenson/FoodSpoilage/wiki/Guide)
 - [List of Commands (coming soon)](https://github.com/dmccoystephenson/FoodSpoilage/wiki/Commands)
 - [FAQ (coming soon)](https://github.com/dmccoystephenson/FoodSpoilage/wiki/FAQ)
