@@ -1,4 +1,3 @@
-
 # Notes For Developers
 - Project building can done with Java 16.
 - This project uses the IntelliJ plugin Minecraft Development and Maven to compile its code.
